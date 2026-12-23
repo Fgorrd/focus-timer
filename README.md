@@ -97,3 +97,17 @@ main.exe
 ## Лицензия
 
 [MIT](LICENSE)
+## Скачать EXE (Windows)
+
+Если не хотите собирать проект вручную, можно взять готовые `.exe` из **GitHub Actions (Artifacts)** или из **Releases** (когда опубликован релиз).
+
+### Вариант A: через GitHub Actions (самый простой без релиза)
+1. Откройте вкладку **Actions** в репозитории
+2. Выберите workflow **Build EXE**
+3. Нажмите **Run workflow** (или откройте последний успешный запуск)
+4. Скачайте artifact **`focus-timer-windows-exe`**
+5. Внутри будут файлы:
+   - `FocusTimer-CSharp-win-x64.exe`
+   - `FocusTimer-CPP-win-x64.exe`
+
+> GitHub Actions собирает Windows EXE автоматически (C# через .NET publish, C++ через MSVC).
